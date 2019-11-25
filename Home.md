@@ -1,4 +1,4 @@
-EGNSS4Cap is geotagging photo application using Galileo differentiators for CAP.
+EGNSS4CAP is geotagging photo application using Galileo differentiators for CAP.
 
 EGNSS4CAP is a mobile phone application for farmers in the European Union to digitalise procedures surrounding their reporting requirements under the current and post-2020 Common Agricultural Policy (CAP) reform. 
 
